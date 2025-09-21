@@ -37,7 +37,11 @@ body {
       margin-bottom: 530px;
       letter-spacing: 3px;
   }
-
+  .titulo {
+      font-size: 14px; /* Reduce el tamaño del texto para dispositivos más pequeños */
+      margin-bottom: 530px;
+      letter-spacing: 3px;
+  }
 }
 .titulo {
  margin-bottom: 180px;
@@ -49,7 +53,7 @@ body {
   opacity: 0;
   animation: fadeIn 3s ease-in-out forwards;
   text-align: center;
- font-size: 6vw; 
+  
 }
 @keyframes fadeIn {
   from {
